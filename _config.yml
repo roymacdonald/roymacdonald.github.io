@@ -4,9 +4,11 @@ markdown: kramdown
 highlighter: rouge
 github_username:  roymacdonald
 # Prose settings
-prose:
-  rooturl: '_posts'
+# prose:
+  # rooturl: '_posts'
 url: https://roymacdonald.github.io/
+plugins:
+  - jekyll-feed
 # Setting exclude replaces Jekyll 3's default list, so the defaults are repeated here.
 exclude:
   - CLAUDE.md
